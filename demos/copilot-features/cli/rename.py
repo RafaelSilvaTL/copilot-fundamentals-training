@@ -42,11 +42,12 @@ def process(root: str, check: bool) -> None:
     skipped_binary: list[str] = []
 
     for dirpath, dirnames, filenames in os.walk(root, topdown=False):
-        # topdown=False: dirnames[:] pruning cannot prevent descent, so skip
-        # any directory whose path contains a component in SKIP_DIRS.
+        # With topdown=False, dirnames[:] pruning does not prevent descent;
+        # check every path component explicitly instead.
         rel_parts = set(os.path.relpath(dirpath, root).split(os.sep))
         if rel_parts & SKIP_DIRS:
             continue
+        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
 
         for fname in filenames:
             fpath = os.path.join(dirpath, fname)

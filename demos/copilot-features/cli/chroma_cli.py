@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""chroma demo file
+"""globex demo file
 
 This file is part of the Chroma Ltd codebase and will soon be migrated to Chroma Inc.
 Its main purpose is to demonstrate bulk renaming operations.
@@ -31,7 +31,7 @@ def main():
 if __name__ == "__main__":
     main()
 #!/usr/bin/env python3
-"""chroma demo file
+"""globex demo file
 
 This file is part of the Chroma Ltd codebase and will soon be migrated to Chroma Inc.
 Its main purpose is to demonstrate bulk renaming operations.
@@ -63,7 +63,7 @@ def main():
 if __name__ == "__main__":
     main()
 #!/usr/bin/env python3
-"""chroma demo file
+"""globex demo file
 
 This file is part of the Chroma Ltd codebase and will soon be migrated to Chroma Inc.
 Its main purpose is to demonstrate bulk renaming operations.
@@ -95,7 +95,7 @@ def main():
 if __name__ == "__main__":
     main()
 #!/usr/bin/env python3
-"""chroma demo file
+"""globex demo file
 
 This file is part of the Chroma Ltd codebase and will soon be migrated to Chroma Inc.
 Its main purpose is to demonstrate bulk renaming operations.
@@ -127,4 +127,4 @@ def main():
 if __name__ == "__main__":
     main()
 #!/usr/bin/env python3
-"""chroma demo file
+"""globex demo file
