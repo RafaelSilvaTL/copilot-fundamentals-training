@@ -2,7 +2,7 @@
 
 - Disallow magic numbers; use named constants.
 
-## Rename Plan: `chroma_` → `chroma_`
+## Rename Plan: `globex_` → `chroma_`
 
 ### Step 1 — Backup
 Before touching any files, create a restore point:
@@ -24,10 +24,10 @@ Apply the rename, then immediately run the full test suite:
 ### Step 4 — CI Gate
 A GitHub Actions workflow enforces the rename is complete and tests stay green:
 - Run `pytest -q` on every push/PR.
-- Fail the build if any `chroma_` identifier survives: `grep -r "chroma_" --include="*.py" --include="*.yaml" --include="*.md" --exclude-dir=".git" .`
+- Fail the build if any `globex_` identifier survives: `grep -r "globex_" --include="*.py" --include="*.yaml" --include="*.md" --exclude-dir=".git" .`
 
 ### Step 5 — Rollback
 If anything goes wrong:
 - **Before merge**: `git checkout main && git branch -D chore/globex-to-chroma-rename`
 - **After merge**: `git revert <merge-commit-sha> && git push origin main`
-- **Automated**: `python cli/revert.py --path .` (inverse of rename.py: `chroma_` → `chroma_`) -->
+- **Automated**: `python cli/revert.py --path .` (inverse of rename.py: `chroma_` → `globex_`) -->
